@@ -1283,6 +1283,141 @@
 				)
 			)
 		)
+		(symbol "Graphic:Logo_Open_Hardware_Small"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "#SYM"
+				(at 0 6.985 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "Logo_Open_Hardware_Small"
+				(at 0 -5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Open Hardware logo, small"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Enable" "0"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Logo"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Logo_Open_Hardware_Small_0_1"
+				(polyline
+					(pts
+						(xy 3.3528 -4.3434) (xy 3.302 -4.318) (xy 3.175 -4.2418) (xy 2.9972 -4.1148) (xy 2.7686 -3.9624)
+						(xy 2.54 -3.81) (xy 2.3622 -3.7084) (xy 2.2352 -3.6068) (xy 2.1844 -3.5814) (xy 2.159 -3.6068)
+						(xy 2.0574 -3.6576) (xy 1.905 -3.7338) (xy 1.8034 -3.7846) (xy 1.6764 -3.8354) (xy 1.6002 -3.8354)
+						(xy 1.6002 -3.8354) (xy 1.5494 -3.7338) (xy 1.4732 -3.5306) (xy 1.3462 -3.302) (xy 1.2446 -3.0226)
+						(xy 1.1176 -2.7178) (xy 0.9652 -2.413) (xy 0.8636 -2.1082) (xy 0.7366 -1.8288) (xy 0.6604 -1.6256)
+						(xy 0.6096 -1.4732) (xy 0.5842 -1.397) (xy 0.5842 -1.397) (xy 0.6604 -1.3208) (xy 0.7874 -1.2446)
+						(xy 1.0414 -1.016) (xy 1.2954 -0.6858) (xy 1.4478 -0.3302) (xy 1.524 0.0762) (xy 1.4732 0.4572)
+						(xy 1.3208 0.8128) (xy 1.0668 1.143) (xy 0.762 1.3716) (xy 0.4064 1.524) (xy 0 1.5748) (xy -0.381 1.5494)
+						(xy -0.7366 1.397) (xy -1.0668 1.143) (xy -1.2192 0.9906) (xy -1.397 0.6604) (xy -1.524 0.3048)
+						(xy -1.524 0.2286) (xy -1.4986 -0.1778) (xy -1.397 -0.5334) (xy -1.1938 -0.8636) (xy -0.9144 -1.143)
+						(xy -0.8636 -1.1684) (xy -0.7366 -1.27) (xy -0.635 -1.3462) (xy -0.5842 -1.397) (xy -1.0668 -2.5908)
+						(xy -1.143 -2.794) (xy -1.2954 -3.1242) (xy -1.397 -3.4036) (xy -1.4986 -3.6322) (xy -1.5748 -3.7846)
+						(xy -1.6002 -3.8354) (xy -1.6002 -3.8354) (xy -1.651 -3.8354) (xy -1.7272 -3.81) (xy -1.905 -3.7338)
+						(xy -2.0066 -3.683) (xy -2.1336 -3.6068) (xy -2.2098 -3.5814) (xy -2.2606 -3.6068) (xy -2.3622 -3.683)
+						(xy -2.54 -3.81) (xy -2.7686 -3.9624) (xy -2.9718 -4.0894) (xy -3.1496 -4.2164) (xy -3.302 -4.318)
+						(xy -3.3528 -4.3434) (xy -3.3782 -4.3434) (xy -3.429 -4.318) (xy -3.5306 -4.2164) (xy -3.7084 -4.064)
+						(xy -3.937 -3.8354) (xy -3.9624 -3.81) (xy -4.1656 -3.6068) (xy -4.318 -3.4544) (xy -4.4196 -3.3274)
+						(xy -4.445 -3.2766) (xy -4.445 -3.2766) (xy -4.4196 -3.2258) (xy -4.318 -3.0734) (xy -4.2164 -2.8956)
+						(xy -4.064 -2.667) (xy -3.6576 -2.0828) (xy -3.8862 -1.5494) (xy -3.937 -1.3716) (xy -4.0386 -1.1684)
+						(xy -4.0894 -1.0414) (xy -4.1148 -0.9652) (xy -4.191 -0.9398) (xy -4.318 -0.9144) (xy -4.5466 -0.8636)
+						(xy -4.8006 -0.8128) (xy -5.0546 -0.7874) (xy -5.2578 -0.7366) (xy -5.4356 -0.7112) (xy -5.5118 -0.6858)
+						(xy -5.5118 -0.6858) (xy -5.5372 -0.635) (xy -5.5372 -0.5588) (xy -5.5372 -0.4318) (xy -5.5626 -0.2286)
+						(xy -5.5626 0.0762) (xy -5.5626 0.127) (xy -5.5372 0.4064) (xy -5.5372 0.635) (xy -5.5372 0.762)
+						(xy -5.5372 0.8382) (xy -5.5372 0.8382) (xy -5.461 0.8382) (xy -5.3086 0.889) (xy -5.08 0.9144)
+						(xy -4.826 0.9652) (xy -4.8006 0.9906) (xy -4.5466 1.0414) (xy -4.318 1.0668) (xy -4.1656 1.1176)
+						(xy -4.0894 1.143) (xy -4.0894 1.143) (xy -4.0386 1.2446) (xy -3.9624 1.4224) (xy -3.8608 1.6256)
+						(xy -3.7846 1.8288) (xy -3.7084 2.0066) (xy -3.6576 2.159) (xy -3.6322 2.2098) (xy -3.6322 2.2098)
+						(xy -3.683 2.286) (xy -3.7592 2.413) (xy -3.8862 2.5908) (xy -4.064 2.8194) (xy -4.064 2.8448)
+						(xy -4.2164 3.0734) (xy -4.3434 3.2512) (xy -4.4196 3.3782) (xy -4.445 3.4544) (xy -4.445 3.4544)
+						(xy -4.3942 3.5052) (xy -4.2926 3.6322) (xy -4.1148 3.81) (xy -3.937 4.0132) (xy -3.8608 4.064)
+						(xy -3.6576 4.2926) (xy -3.5052 4.4196) (xy -3.4036 4.4958) (xy -3.3528 4.5212) (xy -3.3528 4.5212)
+						(xy -3.302 4.4704) (xy -3.1496 4.3688) (xy -2.9718 4.2418) (xy -2.7432 4.0894) (xy -2.7178 4.0894)
+						(xy -2.4892 3.937) (xy -2.3114 3.81) (xy -2.1844 3.7084) (xy -2.1336 3.683) (xy -2.1082 3.683)
+						(xy -2.032 3.7084) (xy -1.8542 3.7592) (xy -1.6764 3.8354) (xy -1.4732 3.937) (xy -1.27 4.0132)
+						(xy -1.143 4.064) (xy -1.0668 4.1148) (xy -1.0668 4.1148) (xy -1.0414 4.191) (xy -1.016 4.3434)
+						(xy -0.9652 4.572) (xy -0.9144 4.8514) (xy -0.889 4.9022) (xy -0.8382 5.1562) (xy -0.8128 5.3848)
+						(xy -0.7874 5.5372) (xy -0.762 5.588) (xy -0.7112 5.6134) (xy -0.5842 5.6134) (xy -0.4064 5.6134)
+						(xy -0.1524 5.6134) (xy 0.0762 5.6134) (xy 0.3302 5.6134) (xy 0.5334 5.6134) (xy 0.6858 5.588)
+						(xy 0.7366 5.588) (xy 0.7366 5.588) (xy 0.762 5.5118) (xy 0.8128 5.334) (xy 0.8382 5.1054) (xy 0.9144 4.826)
+						(xy 0.9144 4.7752) (xy 0.9652 4.5212) (xy 1.016 4.2926) (xy 1.0414 4.1402) (xy 1.0668 4.0894)
+						(xy 1.0668 4.0894) (xy 1.1938 4.0386) (xy 1.3716 3.9624) (xy 1.5748 3.8608) (xy 2.0828 3.6576)
+						(xy 2.7178 4.0894) (xy 2.7686 4.1402) (xy 2.9972 4.2926) (xy 3.175 4.4196) (xy 3.302 4.4958) (xy 3.3782 4.5212)
+						(xy 3.3782 4.5212) (xy 3.429 4.4704) (xy 3.556 4.3434) (xy 3.7338 4.191) (xy 3.9116 3.9878) (xy 4.064 3.8354)
+						(xy 4.2418 3.6576) (xy 4.3434 3.556) (xy 4.4196 3.4798) (xy 4.4196 3.429) (xy 4.4196 3.4036) (xy 4.3942 3.3274)
+						(xy 4.2926 3.2004) (xy 4.1656 2.9972) (xy 4.0132 2.794) (xy 3.8862 2.5908) (xy 3.7592 2.3876)
+						(xy 3.6576 2.2352) (xy 3.6322 2.159) (xy 3.6322 2.1336) (xy 3.683 2.0066) (xy 3.7592 1.8288) (xy 3.8608 1.6002)
+						(xy 4.064 1.1176) (xy 4.3942 1.0414) (xy 4.5974 1.016) (xy 4.8768 0.9652) (xy 5.1308 0.9144) (xy 5.5372 0.8382)
+						(xy 5.5626 -0.6604) (xy 5.4864 -0.6858) (xy 5.4356 -0.6858) (xy 5.2832 -0.7366) (xy 5.0546 -0.762)
+						(xy 4.8006 -0.8128) (xy 4.5974 -0.8636) (xy 4.3688 -0.9144) (xy 4.2164 -0.9398) (xy 4.1402 -0.9398)
+						(xy 4.1148 -0.9652) (xy 4.064 -1.0668) (xy 3.9878 -1.2446) (xy 3.9116 -1.4478) (xy 3.81 -1.651)
+						(xy 3.7338 -1.8542) (xy 3.683 -2.0066) (xy 3.6576 -2.0828) (xy 3.683 -2.1336) (xy 3.7846 -2.2606)
+						(xy 3.8862 -2.4638) (xy 4.0386 -2.667) (xy 4.191 -2.8956) (xy 4.318 -3.0734) (xy 4.3942 -3.2004)
+						(xy 4.445 -3.2766) (xy 4.4196 -3.3274) (xy 4.3434 -3.429) (xy 4.1656 -3.5814) (xy 3.937 -3.8354)
+						(xy 3.8862 -3.8608) (xy 3.683 -4.064) (xy 3.5306 -4.2164) (xy 3.4036 -4.318) (xy 3.3528 -4.3434)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+		)
 		(symbol "Regulator_Linear:LT1963AxST-1.8"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2210,37 +2345,67 @@
 		)
 	)
 	(junction
-		(at 88.9 29.21)
+		(at 59.69 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12ec4917-dae3-4e78-8255-d37d247aa868")
+	)
+	(junction
+		(at 52.07 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2280fc42-2d6b-4b5e-8c58-dda6e9d4424e")
+	)
+	(junction
+		(at 104.14 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24bc0b46-60c8-45c0-8eaf-409b9ed6d5bf")
 	)
 	(junction
-		(at 146.05 29.21)
+		(at 154.94 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "26bc9f86-206c-44bc-9f26-44d483eeabe6")
 	)
 	(junction
-		(at 99.06 59.69)
+		(at 114.3 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29f5e3f8-c602-4208-abb2-a396ded54abf")
 	)
 	(junction
-		(at 109.22 29.21)
+		(at 44.45 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29fcc2e0-f3ec-46d7-9680-dab0fdc2b144")
+	)
+	(junction
+		(at 44.45 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fbb2cb9-773f-469c-9ece-8844a39939c4")
+	)
+	(junction
+		(at 124.46 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f7c258b-1614-4e2c-a609-33a6b8786124")
 	)
 	(junction
-		(at 91.44 52.07)
+		(at 67.31 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c06bd83-02e3-4afc-8372-88e606b5cccd")
+	)
+	(junction
+		(at 106.68 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e952289-9348-499f-bb16-31ee3ead303f")
 	)
 	(junction
-		(at 106.68 52.07)
+		(at 121.92 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76c58420-b80b-46c8-aa6e-d243f7a1018f")
@@ -2252,19 +2417,37 @@
 		(uuid "83a5399a-cad0-422c-9a4b-1c31a7750ac3")
 	)
 	(junction
-		(at 200.66 38.1)
+		(at 52.07 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98655353-f9d6-433a-8bf8-cb8cb532f15b")
+	)
+	(junction
+		(at 67.31 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc8fbe76-1c0c-4eb3-a1a7-f3c883ae5d0e")
+	)
+	(junction
+		(at 194.31 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d120f8ef-8f60-401e-906b-a6e332eb8297")
 	)
 	(junction
-		(at 99.06 39.37)
+		(at 114.3 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d15b69da-204a-4b3d-a0f7-27c2aa1a1808")
 	)
 	(junction
-		(at 146.05 38.1)
+		(at 59.69 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5eb3da3-2428-4b94-8eac-4d027f9616ec")
+	)
+	(junction
+		(at 154.94 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e339a2bd-ac63-4416-abdb-0dd15725b3e5")
@@ -2277,9 +2460,17 @@
 		(at 35.56 34.29)
 		(uuid "4055dd89-e547-46a6-8e52-32bec596c0c6")
 	)
+	(no_connect
+		(at 154.94 46.99)
+		(uuid "4b966582-c708-443f-a438-763d2f6bb23e")
+	)
+	(no_connect
+		(at 154.94 52.07)
+		(uuid "e23feb30-b1e4-4651-b1b2-7fa67fc049c1")
+	)
 	(wire
 		(pts
-			(xy 109.22 34.29) (xy 109.22 39.37)
+			(xy 124.46 34.29) (xy 124.46 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2289,7 +2480,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 38.1) (xy 149.86 38.1)
+			(xy 44.45 34.29) (xy 52.07 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18f029c2-8b0c-4183-9028-da43b9ba4335")
+	)
+	(wire
+		(pts
+			(xy 154.94 44.45) (xy 158.75 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2299,7 +2500,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 39.37) (xy 99.06 39.37)
+			(xy 104.14 39.37) (xy 114.3 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2309,7 +2510,17 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 34.29) (xy 88.9 39.37)
+			(xy 52.07 29.21) (xy 59.69 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "421eb9f8-2145-4820-9916-a1ee8caa8dcd")
+	)
+	(wire
+		(pts
+			(xy 104.14 34.29) (xy 104.14 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2319,7 +2530,27 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 22.86) (xy 195.58 27.94)
+			(xy 59.69 34.29) (xy 67.31 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce02a23-b42f-4463-863b-269a9a991f62")
+	)
+	(wire
+		(pts
+			(xy 59.69 29.21) (xy 67.31 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5daae0fa-037a-43c8-929d-5b7dc9836c7f")
+	)
+	(wire
+		(pts
+			(xy 189.23 33.02) (xy 189.23 38.1)
 		)
 		(stroke
 			(width 0)
@@ -2329,7 +2560,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 57.15) (xy 106.68 59.69)
+			(xy 121.92 57.15) (xy 121.92 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2339,7 +2570,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 33.02) (xy 195.58 33.02)
+			(xy 184.15 43.18) (xy 189.23 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2349,7 +2580,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 38.1) (xy 203.2 38.1)
+			(xy 194.31 48.26) (xy 196.85 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2359,7 +2590,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 22.86) (xy 146.05 24.13)
+			(xy 35.56 29.21) (xy 44.45 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b1777c9-2f5c-47b7-b5d5-e3b1efe2b7ac")
+	)
+	(wire
+		(pts
+			(xy 154.94 29.21) (xy 154.94 30.48)
 		)
 		(stroke
 			(width 0)
@@ -2369,7 +2610,17 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 57.15) (xy 91.44 59.69)
+			(xy 52.07 34.29) (xy 59.69 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b785c19-7dc3-411e-ab68-d2af9c9e8438")
+	)
+	(wire
+		(pts
+			(xy 106.68 57.15) (xy 106.68 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2379,7 +2630,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 34.29) (xy 146.05 38.1)
+			(xy 154.94 40.64) (xy 154.94 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2389,7 +2640,17 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 59.69) (xy 99.06 59.69)
+			(xy 44.45 29.21) (xy 52.07 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a52c69f2-d034-4143-90d7-06070e28ac5c")
+	)
+	(wire
+		(pts
+			(xy 106.68 59.69) (xy 114.3 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2399,7 +2660,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 59.69) (xy 99.06 59.69)
+			(xy 121.92 59.69) (xy 114.3 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2409,7 +2670,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 39.37) (xy 99.06 39.37)
+			(xy 124.46 39.37) (xy 114.3 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2419,7 +2680,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 38.1) (xy 146.05 38.1)
+			(xy 152.4 44.45) (xy 154.94 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2437,8 +2698,52 @@
 		)
 		(uuid "e9f260b5-73b6-45b6-8549-707ff1c88f30")
 	)
+	(rectangle
+		(start 20.32 19.685)
+		(end 135.255 67.31)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 06bf0b15-2aec-4759-b59c-23841e33df92)
+	)
+	(rectangle
+		(start 141.605 19.685)
+		(end 217.805 66.675)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1ed25605-c7af-43b6-ad51-669de8329911)
+	)
+	(text "Analog Threshold Trigger"
+		(exclude_from_sim no)
+		(at 183.388 18.796 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "07b67d93-e011-400a-a7ba-8a7cdbf4abd3")
+	)
+	(text "+/-12V Low Noise Power Supply"
+		(exclude_from_sim no)
+		(at 65.786 18.542 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "14212123-6aa4-4e56-90c6-86db74414966")
+	)
 	(label "analog mirror"
-		(at 195.58 22.86 180)
+		(at 189.23 33.02 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2449,7 +2754,7 @@
 		(uuid "048afd79-7546-48bd-8b69-24a34dc6812b")
 	)
 	(label "ref"
-		(at 191.77 33.02 0)
+		(at 185.42 43.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2460,7 +2765,7 @@
 		(uuid "074419ae-f2fd-4e49-8e6a-1e6fdda2517c")
 	)
 	(label "analog mirror"
-		(at 146.05 22.86 0)
+		(at 154.94 29.21 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2472,7 +2777,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 31.75 90)
+		(at 85.09 31.75 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2481,7 +2786,7 @@
 		(fields_autoplaced yes)
 		(uuid "068bb4f0-7848-4802-bde1-784df78ca8d6")
 		(property "Reference" "#PWR04"
-			(at 76.2 31.75 0)
+			(at 91.44 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2490,7 +2795,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 73.025 31.75 90)
+			(at 88.265 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2499,7 +2804,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 31.75 0)
+			(at 85.09 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2508,7 +2813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 31.75 0)
+			(at 85.09 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2517,7 +2822,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 69.85 31.75 0)
+			(at 85.09 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2539,7 +2844,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 88.9 31.75 0)
+		(at 104.14 31.75 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2548,7 +2853,7 @@
 		(dnp no)
 		(uuid "08b19058-f3b4-494d-b37d-b9aa2281870b")
 		(property "Reference" "C1"
-			(at 86.5759 30.5441 0)
+			(at 101.8159 30.5441 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2557,7 +2862,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 86.5759 32.9684 0)
+			(at 101.8159 32.9684 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2566,7 +2871,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 88.9 31.75 0)
+			(at 104.14 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2575,7 +2880,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 88.9 31.75 0)
+			(at 104.14 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2584,7 +2889,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 88.9 31.75 0)
+			(at 104.14 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2593,7 +2898,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 88.9 31.75 0)
+			(at 104.14 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2602,7 +2907,7 @@
 			)
 		)
 		(property "Part" "CL21B105KAFNNNE"
-			(at 88.9 31.75 0)
+			(at 104.14 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2627,7 +2932,7 @@
 	)
 	(symbol
 		(lib_id "power:+15V")
-		(at 69.85 29.21 270)
+		(at 85.09 29.21 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2636,7 +2941,7 @@
 		(fields_autoplaced yes)
 		(uuid "0ac28867-c48b-4533-967e-9c049330dc07")
 		(property "Reference" "#PWR02"
-			(at 66.04 29.21 0)
+			(at 81.28 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2645,7 +2950,7 @@
 			)
 		)
 		(property "Value" "+15V"
-			(at 73.025 29.21 90)
+			(at 88.265 29.21 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2654,7 +2959,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 29.21 0)
+			(at 85.09 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2663,7 +2968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 29.21 0)
+			(at 85.09 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2672,7 +2977,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+15V\""
-			(at 69.85 29.21 0)
+			(at 85.09 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2694,7 +2999,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 140.97 29.21 270)
+		(at 149.86 35.56 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2703,7 +3008,7 @@
 		(fields_autoplaced yes)
 		(uuid "1286885b-9340-4ca8-aa6d-104bd20f9f38")
 		(property "Reference" "#PWR016"
-			(at 134.62 29.21 0)
+			(at 143.51 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2712,7 +3017,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.7951 29.21 90)
+			(at 146.6851 35.56 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2721,7 +3026,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 29.21 0)
+			(at 149.86 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2730,7 +3035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 29.21 0)
+			(at 149.86 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2739,7 +3044,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 140.97 29.21 0)
+			(at 149.86 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2761,7 +3066,7 @@
 	)
 	(symbol
 		(lib_id "power:-12V")
-		(at 106.68 52.07 270)
+		(at 121.92 52.07 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2770,7 +3075,7 @@
 		(fields_autoplaced yes)
 		(uuid "13882ea3-ac7e-4d17-bc33-e31f11d92beb")
 		(property "Reference" "#PWR011"
-			(at 102.87 52.07 0)
+			(at 118.11 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2779,7 +3084,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 109.855 52.07 90)
+			(at 125.095 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2788,7 +3093,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 52.07 0)
+			(at 121.92 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2797,7 +3102,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 52.07 0)
+			(at 121.92 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2806,7 +3111,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-12V\""
-			(at 106.68 52.07 0)
+			(at 121.92 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2828,7 +3133,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 99.06 59.69 0)
+		(at 114.3 59.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2837,7 +3142,7 @@
 		(fields_autoplaced yes)
 		(uuid "1cf247d7-36cd-4982-acf5-42a6f13730c8")
 		(property "Reference" "#PWR010"
-			(at 99.06 66.04 0)
+			(at 114.3 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2846,7 +3151,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 99.06 63.8231 0)
+			(at 114.3 63.8231 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2854,7 +3159,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 59.69 0)
+			(at 114.3 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2863,7 +3168,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 59.69 0)
+			(at 114.3 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2872,7 +3177,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 59.69 0)
+			(at 114.3 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2894,7 +3199,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 138.43 43.18 0)
+		(at 147.32 49.53 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2904,7 +3209,7 @@
 		(fields_autoplaced yes)
 		(uuid "20661d68-84b6-443c-95fe-f114bfa67d20")
 		(property "Reference" "#PWR01"
-			(at 138.43 49.53 0)
+			(at 147.32 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2913,7 +3218,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 138.43 47.3131 0)
+			(at 147.32 53.6631 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2921,7 +3226,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 43.18 0)
+			(at 147.32 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2930,7 +3235,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 43.18 0)
+			(at 147.32 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2939,7 +3244,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 138.43 43.18 0)
+			(at 147.32 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2961,7 +3266,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:MC79M12_TO220")
-		(at 99.06 52.07 0)
+		(at 114.3 52.07 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2970,7 +3275,7 @@
 		(dnp no)
 		(uuid "22fe4e7d-e746-41e3-a966-1482034eda5c")
 		(property "Reference" "U2"
-			(at 99.06 46.0205 0)
+			(at 114.3 46.0205 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2978,7 +3283,7 @@
 			)
 		)
 		(property "Value" "-12V LDO"
-			(at 99.06 48.4448 0)
+			(at 114.3 48.4448 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2986,7 +3291,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 99.06 46.99 0)
+			(at 114.3 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2996,7 +3301,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.onsemi.com/pub/Collateral/MC79M00-D.PDF"
-			(at 99.06 52.07 0)
+			(at 114.3 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3005,7 +3310,7 @@
 			)
 		)
 		(property "Description" "Negative 500mA 35V Linear Regulator, Fixed Output -12V, TO-220"
-			(at 99.06 52.07 0)
+			(at 114.3 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3014,7 +3319,7 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 99.06 52.07 0)
+			(at 114.3 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3023,7 +3328,7 @@
 			)
 		)
 		(property "Part" "MC79M12CDTRKG"
-			(at 99.06 52.07 0)
+			(at 114.3 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3051,7 +3356,7 @@
 	)
 	(symbol
 		(lib_id "Custom:TLV1805QDBVRQ1")
-		(at 203.2 30.48 0)
+		(at 196.85 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3059,7 +3364,7 @@
 		(dnp no)
 		(uuid "27ff09e3-422b-4c26-9f3f-68ce603be81d")
 		(property "Reference" "U4"
-			(at 201.93 23.368 0)
+			(at 195.58 33.528 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3067,7 +3372,7 @@
 			)
 		)
 		(property "Value" "TLV1805QDBVRQ1"
-			(at 209.296 25.146 0)
+			(at 202.946 35.306 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3075,7 +3380,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 203.2 40.005 0)
+			(at 196.85 50.165 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3083,8 +3388,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv3501.pdf"
-			(at 203.2 41.91 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv1805-q1.pdf"
+			(at 196.85 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3092,8 +3397,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Speed Comparator, 4.5-ns, Rail-to-Rail, Push-Pull CMOS Output, SOT-23-6"
-			(at 199.39 48.006 0)
+		(property "Description" "Comparator Standard (General Purpose) Push-Pull SOT-23-6"
+			(at 193.04 58.166 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 196.85 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "TLV1805QDBVRQ1"
+			(at 196.85 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3130,7 +3453,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 52.07 34.29 0)
+		(at 44.45 34.29 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3139,7 +3462,7 @@
 		(fields_autoplaced yes)
 		(uuid "282e4562-4b53-4c49-a23e-78daf3475e46")
 		(property "Reference" "#PWR05"
-			(at 52.07 40.64 0)
+			(at 44.45 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3148,7 +3471,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 52.07 38.4231 0)
+			(at 44.45 38.4231 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3156,7 +3479,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 52.07 34.29 0)
+			(at 44.45 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3165,7 +3488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 52.07 34.29 0)
+			(at 44.45 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3174,7 +3497,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 34.29 0)
+			(at 44.45 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3196,7 +3519,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 109.22 31.75 0)
+		(at 124.46 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3204,7 +3527,7 @@
 		(dnp no)
 		(uuid "3bf960ba-ed48-4506-a82a-66947cd7145c")
 		(property "Reference" "C2"
-			(at 111.5441 30.5441 0)
+			(at 126.7841 30.5441 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3213,7 +3536,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 111.5441 32.9684 0)
+			(at 126.7841 32.9684 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3222,7 +3545,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 109.22 31.75 0)
+			(at 124.46 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3231,7 +3554,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 109.22 31.75 0)
+			(at 124.46 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3240,7 +3563,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 109.22 31.75 0)
+			(at 124.46 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3249,7 +3572,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 109.22 31.75 0)
+			(at 124.46 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3258,7 +3581,7 @@
 			)
 		)
 		(property "Part" "CL21B105KAFNNNE"
-			(at 109.22 31.75 0)
+			(at 124.46 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3282,8 +3605,90 @@
 		)
 	)
 	(symbol
+		(lib_id "Graphic:Logo_Open_Hardware_Small")
+		(at 53.34 54.61 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40473f36-817c-4989-935b-dfdad5f42395")
+		(property "Reference" "SYM1"
+			(at 53.34 47.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Logo_Open_Hardware_Small"
+			(at 53.34 60.325 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Custom:CC-BY-SA Symbol"
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Open Hardware logo, small"
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" ""
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project ""
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "SYM1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:-12V")
-		(at 200.66 38.1 180)
+		(at 194.31 48.26 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3292,7 +3697,7 @@
 		(fields_autoplaced yes)
 		(uuid "45068bfe-9559-41b3-ac98-0a8afa3174f2")
 		(property "Reference" "#PWR020"
-			(at 200.66 34.29 0)
+			(at 194.31 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3301,7 +3706,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 200.66 42.2331 0)
+			(at 194.31 52.3931 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3309,7 +3714,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 38.1 0)
+			(at 194.31 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3318,7 +3723,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 38.1 0)
+			(at 194.31 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3327,7 +3732,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-12V\""
-			(at 200.66 38.1 0)
+			(at 194.31 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3349,7 +3754,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 154.94 38.1 0)
+		(at 163.83 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3357,7 +3762,7 @@
 		(dnp no)
 		(uuid "56ae127f-6f9c-4e3d-9c14-71f83cfb786d")
 		(property "Reference" "J4"
-			(at 153.67 33.02 0)
+			(at 162.56 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3366,7 +3771,7 @@
 			)
 		)
 		(property "Value" "Input BNC"
-			(at 149.86 35.052 0)
+			(at 158.75 41.402 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3375,7 +3780,7 @@
 			)
 		)
 		(property "Footprint" "Custom:CONN_731713150_MOL"
-			(at 154.94 38.1 0)
+			(at 163.83 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3384,7 +3789,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/731713150?display=pdf"
-			(at 154.94 38.1 0)
+			(at 163.83 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3393,7 +3798,7 @@
 			)
 		)
 		(property "Description" "BNC Connector Jack, Female Socket 50 Ohms Through Hole, Right Angle Solder"
-			(at 154.94 38.1 0)
+			(at 163.83 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3402,7 +3807,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 154.94 38.1 0)
+			(at 163.83 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3411,7 +3816,7 @@
 			)
 		)
 		(property "Part" "0731713150"
-			(at 154.94 38.1 0)
+			(at 163.83 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3436,7 +3841,7 @@
 	)
 	(symbol
 		(lib_id "power:-15V")
-		(at 91.44 52.07 90)
+		(at 106.68 52.07 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3445,7 +3850,7 @@
 		(fields_autoplaced yes)
 		(uuid "619e4557-6063-4ba2-bdfa-df4dc258d812")
 		(property "Reference" "#PWR013"
-			(at 95.25 52.07 0)
+			(at 110.49 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3454,7 +3859,7 @@
 			)
 		)
 		(property "Value" "-15V"
-			(at 88.265 52.07 90)
+			(at 103.505 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3463,7 +3868,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 52.07 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3472,7 +3877,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 52.07 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3481,7 +3886,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-15V\""
-			(at 91.44 52.07 0)
+			(at 106.68 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3568,75 +3973,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 52.07 29.21 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77347c72-4f6e-4b5c-a3c8-d6a219f6f575")
-		(property "Reference" "#PWR06"
-			(at 55.88 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 48.8951 29.21 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 52.07 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 52.07 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f99b5f2d-0343-4c10-b863-7160fa0670b2")
-		)
-		(instances
-			(project ""
-				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:LT1963AxST-1.8")
-		(at 99.06 31.75 0)
+		(at 114.3 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3645,7 +3983,7 @@
 		(fields_autoplaced yes)
 		(uuid "7c3d86dc-b9e8-48ff-9da7-c690eb8e09a0")
 		(property "Reference" "U1"
-			(at 99.06 22.5255 0)
+			(at 114.3 22.5255 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3653,7 +3991,7 @@
 			)
 		)
 		(property "Value" "+12V LDO"
-			(at 99.06 24.9498 0)
+			(at 114.3 24.9498 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3661,7 +3999,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 99.06 43.18 0)
+			(at 114.3 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3670,7 +4008,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/slvs059t/slvs059t.pdf"
-			(at 99.06 45.72 0)
+			(at 114.3 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3679,7 +4017,7 @@
 			)
 		)
 		(property "Description" "Linear Voltage Regulator IC Positive Fixed 1 Output 500mA TO-252-3"
-			(at 99.06 31.75 0)
+			(at 114.3 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3688,7 +4026,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 99.06 31.75 0)
+			(at 114.3 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3697,7 +4035,7 @@
 			)
 		)
 		(property "Part" "UA78M12CKVURG3"
-			(at 99.06 31.75 0)
+			(at 114.3 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3725,7 +4063,7 @@
 	)
 	(symbol
 		(lib_id "power:-15V")
-		(at 69.85 34.29 270)
+		(at 85.09 34.29 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3734,7 +4072,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f20b07e-402f-4fa8-92ff-b188a2172ee0")
 		(property "Reference" "#PWR03"
-			(at 66.04 34.29 0)
+			(at 81.28 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3743,7 +4081,7 @@
 			)
 		)
 		(property "Value" "-15V"
-			(at 73.025 34.29 90)
+			(at 88.265 34.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3752,7 +4090,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 69.85 34.29 0)
+			(at 85.09 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3761,7 +4099,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 34.29 0)
+			(at 85.09 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3770,7 +4108,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-15V\""
-			(at 69.85 34.29 0)
+			(at 85.09 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3792,7 +4130,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Potentiometer_Trim")
-		(at 186.69 33.02 0)
+		(at 180.34 43.18 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3801,7 +4139,7 @@
 		(dnp no)
 		(uuid "80b27905-236b-4502-93ce-d3b530c7f9ea")
 		(property "Reference" "RV1"
-			(at 185.42 31.242 0)
+			(at 179.07 41.402 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3810,7 +4148,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 186.69 34.798 90)
+			(at 180.34 44.958 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3819,7 +4157,7 @@
 			)
 		)
 		(property "Footprint" "Custom:Bourns_3224X"
-			(at 186.69 33.02 0)
+			(at 180.34 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3828,7 +4166,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/3224.pdf"
-			(at 186.69 33.02 0)
+			(at 180.34 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3837,7 +4175,7 @@
 			)
 		)
 		(property "Description" "10 kOhms 0.25W, 1/4W Gull Wing Surface Mount Trimmer Potentiometer Cermet 12.0 Turn Top Adjustment"
-			(at 186.69 33.02 0)
+			(at 180.34 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3846,7 +4184,7 @@
 			)
 		)
 		(property "Manufacturer" "Bourns Inc."
-			(at 186.69 33.02 0)
+			(at 180.34 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3855,7 +4193,7 @@
 			)
 		)
 		(property "Part" "3224X-1-103E"
-			(at 186.69 33.02 0)
+			(at 180.34 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3883,7 +4221,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 186.69 29.21 0)
+		(at 180.34 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3892,7 +4230,7 @@
 		(fields_autoplaced yes)
 		(uuid "81f9352d-1bb0-4455-a635-132625acdba4")
 		(property "Reference" "#PWR018"
-			(at 186.69 33.02 0)
+			(at 180.34 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3901,7 +4239,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 186.69 25.0769 0)
+			(at 180.34 35.2369 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3909,7 +4247,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 29.21 0)
+			(at 180.34 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3918,7 +4256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 29.21 0)
+			(at 180.34 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3927,7 +4265,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 186.69 29.21 0)
+			(at 180.34 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3948,8 +4286,90 @@
 		)
 	)
 	(symbol
+		(lib_id "Graphic:Logo_Open_Hardware_Small")
+		(at 53.34 54.61 0)
+		(unit 1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "86b1686a-a733-43f4-8c87-39a2d8a2181b")
+		(property "Reference" "SYM2"
+			(at 53.34 47.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Logo_Open_Hardware_Small"
+			(at 53.34 60.325 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Symbol:OSHW-Logo_5.7x6mm_SilkScreen"
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Open Hardware logo, small"
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" ""
+			(at 53.34 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "Fast mirror sync board"
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "SYM2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
-		(at 200.66 22.86 0)
+		(at 194.31 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3958,7 +4378,7 @@
 		(fields_autoplaced yes)
 		(uuid "8934803e-baf9-4441-9d8a-a209e9f808a6")
 		(property "Reference" "#PWR019"
-			(at 200.66 26.67 0)
+			(at 194.31 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3967,7 +4387,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 200.66 18.7269 0)
+			(at 194.31 28.8869 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3975,7 +4395,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 22.86 0)
+			(at 194.31 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3984,7 +4404,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 22.86 0)
+			(at 194.31 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3993,7 +4413,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 200.66 22.86 0)
+			(at 194.31 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4014,75 +4434,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 35.56 29.21 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8a6180a2-026f-4a77-978c-8b93006730ab")
-		(property "Reference" "#PWR014"
-			(at 31.75 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 38.735 29.21 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 35.56 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 35.56 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7d3476e6-a11f-47f6-9bb6-a660fdae9ad1")
-		)
-		(instances
-			(project "Fast mirror sync board"
-				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
-		(at 146.05 26.67 0)
+		(at 154.94 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4090,7 +4443,7 @@
 		(dnp no)
 		(uuid "90064c05-5387-44c2-9203-149c12182bbe")
 		(property "Reference" "R2"
-			(at 147.5486 25.4578 0)
+			(at 156.4386 31.8078 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4098,8 +4451,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 146.05 28.448 90)
+		(property "Value" "1e5"
+			(at 154.94 34.798 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4108,7 +4461,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 146.05 26.67 0)
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4116,8 +4469,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/panasonic-electronic-components/ERA-6AEB103V/1465773"
-			(at 146.05 26.67 0)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCF0805DTE100K/1708181"
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4125,8 +4478,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10 kOhms ±0.1% 0.125W, 1/8W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
-			(at 146.05 26.67 0)
+		(property "Description" "100 kOhms ±0.5% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4134,8 +4487,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Panasonic Electronic Components"
-			(at 146.05 26.67 0)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4143,8 +4496,8 @@
 				(hide yes)
 			)
 		)
-		(property "Part" "ERA-6AEB103V"
-			(at 146.05 26.67 0)
+		(property "Part" "RNCF0805DTE100K"
+			(at 154.94 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4169,15 +4522,16 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 143.51 29.21 90)
+		(at 44.45 31.75 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9328bff3-721b-4691-8544-8c03f4177a7c")
-		(property "Reference" "C5"
-			(at 144.272 24.638 90)
+		(uuid "902da20b-db10-4d70-b290-9821f6c7ff12")
+		(property "Reference" "C6"
+			(at 41.91 31.242 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4186,7 +4540,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 144.526 26.416 90)
+			(at 42.672 33.528 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4195,7 +4549,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 143.51 29.21 0)
+			(at 44.45 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4204,7 +4558,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 143.51 29.21 0)
+			(at 44.45 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4213,7 +4567,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 143.51 29.21 0)
+			(at 44.45 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4222,7 +4576,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 143.51 29.21 0)
+			(at 44.45 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4231,7 +4585,182 @@
 			)
 		)
 		(property "Part" "CL21B105KAFNNNE"
-			(at 143.51 29.21 0)
+			(at 44.45 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ca8f7d37-8e89-4476-90ef-bbc8d749238f")
+		)
+		(pin "2"
+			(uuid "779cf530-141e-4ae6-b2b7-b769eacd2997")
+		)
+		(instances
+			(project "Fast mirror sync board"
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 67.31 31.75 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "918ec2d5-3b33-4fd7-bfc2-8594f21cffa1")
+		(property "Reference" "C9"
+			(at 64.77 31.242 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1µF"
+			(at 65.532 33.528 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 67.31 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+			(at 67.31 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
+			(at 67.31 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 67.31 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "CL21B105KAFNNNE"
+			(at 67.31 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bf6baf38-b039-4a31-8923-88f2b66203b0")
+		)
+		(pin "2"
+			(uuid "9d7c0b96-8353-409d-8887-fcdb76641c85")
+		)
+		(instances
+			(project "Fast mirror sync board"
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 152.4 35.56 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9328bff3-721b-4691-8544-8c03f4177a7c")
+		(property "Reference" "C5"
+			(at 153.162 30.988 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1µF"
+			(at 153.416 32.766 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 152.4 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+			(at 152.4 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
+			(at 152.4 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 152.4 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "CL21B105KAFNNNE"
+			(at 152.4 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4350,8 +4879,74 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 44.45 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "95346e0e-4963-4044-be5f-4fc0d3be214f")
+		(property "Reference" "#PWR06"
+			(at 44.45 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.45 25.0769 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 44.45 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 44.45 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "caabed54-ddc0-4ec6-9fce-b09aae4c3256")
+		)
+		(instances
+			(project ""
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 215.9 30.48 0)
+		(at 209.55 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4359,7 +4954,7 @@
 		(dnp no)
 		(uuid "9657d015-be6a-47ae-b45e-d2b07942cb25")
 		(property "Reference" "J2"
-			(at 219.202 25.4 0)
+			(at 212.852 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4368,7 +4963,7 @@
 			)
 		)
 		(property "Value" "Output BNC"
-			(at 210.82 27.432 0)
+			(at 204.47 37.592 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4377,7 +4972,7 @@
 			)
 		)
 		(property "Footprint" "Custom:CONN_731713150_MOL"
-			(at 215.9 30.48 0)
+			(at 209.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4386,7 +4981,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/731713150?display=pdf"
-			(at 215.9 30.48 0)
+			(at 209.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4395,7 +4990,7 @@
 			)
 		)
 		(property "Description" "BNC Connector Jack, Female Socket 50 Ohms Through Hole, Right Angle Solder"
-			(at 215.9 30.48 0)
+			(at 209.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4404,7 +4999,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 215.9 30.48 0)
+			(at 209.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4413,7 +5008,7 @@
 			)
 		)
 		(property "Part" "0731713150"
-			(at 215.9 30.48 0)
+			(at 209.55 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4438,7 +5033,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 215.9 35.56 0)
+		(at 209.55 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4447,7 +5042,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e10df8c-981a-48bc-9c64-44a167617065")
 		(property "Reference" "#PWR021"
-			(at 215.9 41.91 0)
+			(at 209.55 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4456,7 +5051,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 39.6931 0)
+			(at 209.55 49.8531 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4464,7 +5059,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 215.9 35.56 0)
+			(at 209.55 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4473,7 +5068,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 215.9 35.56 0)
+			(at 209.55 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4482,7 +5077,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 35.56 0)
+			(at 209.55 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4504,7 +5099,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 154.94 43.18 0)
+		(at 163.83 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4513,7 +5108,7 @@
 		(fields_autoplaced yes)
 		(uuid "a069b565-e49f-4146-98ea-75847eaa757d")
 		(property "Reference" "#PWR015"
-			(at 154.94 49.53 0)
+			(at 163.83 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4522,7 +5117,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 47.3131 0)
+			(at 163.83 53.6631 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4530,7 +5125,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 43.18 0)
+			(at 163.83 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4539,7 +5134,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 43.18 0)
+			(at 163.83 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4548,7 +5143,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 43.18 0)
+			(at 163.83 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4570,7 +5165,7 @@
 	)
 	(symbol
 		(lib_id "Custom:DPU01L-15")
-		(at 67.31 34.29 0)
+		(at 82.55 34.29 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4579,7 +5174,7 @@
 		(fields_autoplaced yes)
 		(uuid "a290f9e5-c8ec-4943-a706-85659dfc4bdc")
 		(property "Reference" "PS1"
-			(at 60.96 23.9225 0)
+			(at 76.2 23.9225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4587,7 +5182,7 @@
 			)
 		)
 		(property "Value" "DPU01L-15"
-			(at 60.96 26.3468 0)
+			(at 76.2 26.3468 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4595,7 +5190,7 @@
 			)
 		)
 		(property "Footprint" "Custom:CONV_DPU01L-15"
-			(at 67.31 34.29 0)
+			(at 82.55 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4605,7 +5200,7 @@
 			)
 		)
 		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2187/SPU01%2CDUP01_Series_Ds.pdf"
-			(at 67.31 34.29 0)
+			(at 82.55 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4614,7 +5209,7 @@
 			)
 		)
 		(property "Description" "Isolated Module DC DC Converter 2 Output 15V -15V 33mA, 33mA 4.5V - 5.5V Input"
-			(at 67.31 34.29 0)
+			(at 82.55 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4623,7 +5218,7 @@
 			)
 		)
 		(property "Manufacturer" "MEAN WELL USA Inc."
-			(at 67.31 34.29 0)
+			(at 82.55 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4632,7 +5227,7 @@
 			)
 		)
 		(property "Part" "DPU01L-15"
-			(at 67.31 34.29 0)
+			(at 82.55 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4666,7 +5261,7 @@
 	)
 	(symbol
 		(lib_id "power:+15V")
-		(at 88.9 29.21 90)
+		(at 104.14 29.21 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4675,7 +5270,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa814c8a-7d8d-4b87-95bc-f666894292f6")
 		(property "Reference" "#PWR07"
-			(at 92.71 29.21 0)
+			(at 107.95 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4684,7 +5279,7 @@
 			)
 		)
 		(property "Value" "+15V"
-			(at 85.725 29.21 90)
+			(at 100.965 29.21 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4693,7 +5288,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 29.21 0)
+			(at 104.14 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4702,7 +5297,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 29.21 0)
+			(at 104.14 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4711,7 +5306,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+15V\""
-			(at 88.9 29.21 0)
+			(at 104.14 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4733,7 +5328,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 146.05 31.75 0)
+		(at 154.94 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4741,7 +5336,7 @@
 		(dnp no)
 		(uuid "ac32448e-6d68-470f-9705-e2ae188c8261")
 		(property "Reference" "R1"
-			(at 147.5486 30.5378 0)
+			(at 156.4386 36.8878 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4750,7 +5345,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 146.05 33.528 90)
+			(at 154.94 39.878 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4759,7 +5354,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 146.05 31.75 0)
+			(at 154.94 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4768,7 +5363,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCF0805DTE10R0/1708178"
-			(at 146.05 31.75 0)
+			(at 154.94 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4777,7 +5372,7 @@
 			)
 		)
 		(property "Description" "10 Ohms ±0.5% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
-			(at 146.05 31.75 0)
+			(at 154.94 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4786,7 +5381,7 @@
 			)
 		)
 		(property "Manufacturer" "Stackpole Electronics Inc"
-			(at 146.05 31.75 0)
+			(at 154.94 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4795,7 +5390,7 @@
 			)
 		)
 		(property "Part" "RNCF0805DTE10R0"
-			(at 146.05 31.75 0)
+			(at 154.94 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4820,7 +5415,7 @@
 	)
 	(symbol
 		(lib_id "power:-12V")
-		(at 186.69 36.83 180)
+		(at 180.34 46.99 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4829,7 +5424,7 @@
 		(fields_autoplaced yes)
 		(uuid "baf98979-1f08-4f6c-8e9a-237728bbb003")
 		(property "Reference" "#PWR017"
-			(at 186.69 33.02 0)
+			(at 180.34 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4838,7 +5433,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 186.69 40.9631 0)
+			(at 180.34 51.1231 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4846,7 +5441,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 36.83 0)
+			(at 180.34 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4855,7 +5450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.69 36.83 0)
+			(at 180.34 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4864,7 +5459,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-12V\""
-			(at 186.69 36.83 0)
+			(at 180.34 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4886,7 +5481,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 99.06 39.37 0)
+		(at 114.3 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4895,7 +5490,7 @@
 		(fields_autoplaced yes)
 		(uuid "bd3b55ea-dce4-40ae-997b-720ae2355320")
 		(property "Reference" "#PWR08"
-			(at 99.06 45.72 0)
+			(at 114.3 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4904,7 +5499,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 99.06 43.5031 0)
+			(at 114.3 43.5031 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4912,7 +5507,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 39.37 0)
+			(at 114.3 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4921,7 +5516,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 39.37 0)
+			(at 114.3 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4930,7 +5525,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 99.06 39.37 0)
+			(at 114.3 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4952,7 +5547,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 138.43 38.1 0)
+		(at 147.32 44.45 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4961,7 +5556,7 @@
 		(dnp no)
 		(uuid "c5509d30-e84a-4cc5-8860-0cbbdf103534")
 		(property "Reference" "J1"
-			(at 139.7 33.02 0)
+			(at 148.59 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4970,7 +5565,7 @@
 			)
 		)
 		(property "Value" "Input BNC"
-			(at 143.51 35.052 0)
+			(at 152.4 41.402 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4979,7 +5574,7 @@
 			)
 		)
 		(property "Footprint" "Custom:CONN_731713150_MOL"
-			(at 138.43 38.1 0)
+			(at 147.32 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4988,7 +5583,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/731713150?display=pdf"
-			(at 138.43 38.1 0)
+			(at 147.32 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4997,7 +5592,7 @@
 			)
 		)
 		(property "Description" "BNC Connector Jack, Female Socket 50 Ohms Through Hole, Right Angle Solder"
-			(at 138.43 38.1 0)
+			(at 147.32 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5006,7 +5601,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 138.43 38.1 0)
+			(at 147.32 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5015,7 +5610,7 @@
 			)
 		)
 		(property "Part" "0731713150"
-			(at 138.43 38.1 0)
+			(at 147.32 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5040,16 +5635,16 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 91.44 54.61 0)
+		(at 59.69 31.75 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d0d402e1-b4dd-417b-ba36-a8265ca45227")
-		(property "Reference" "C3"
-			(at 89.1159 53.4041 0)
+		(uuid "c9dcbf96-36a1-4691-a57b-9bdf348fcf54")
+		(property "Reference" "C8"
+			(at 57.15 31.242 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5058,7 +5653,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 89.1159 55.8284 0)
+			(at 57.912 33.528 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5067,7 +5662,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 91.44 54.61 0)
+			(at 59.69 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5076,7 +5671,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 91.44 54.61 0)
+			(at 59.69 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5085,7 +5680,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 91.44 54.61 0)
+			(at 59.69 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5094,7 +5689,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 91.44 54.61 0)
+			(at 59.69 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5103,7 +5698,95 @@
 			)
 		)
 		(property "Part" "CL21B105KAFNNNE"
-			(at 91.44 54.61 0)
+			(at 59.69 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "409366e1-b1f3-45aa-af0a-490623cf6576")
+		)
+		(pin "2"
+			(uuid "3dfbacfe-83e3-47d2-8b2d-3e7152a5f486")
+		)
+		(instances
+			(project "Fast mirror sync board"
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 106.68 54.61 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d0d402e1-b4dd-417b-ba36-a8265ca45227")
+		(property "Reference" "C3"
+			(at 104.3559 53.4041 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1µF"
+			(at 104.3559 55.8284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 106.68 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+			(at 106.68 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
+			(at 106.68 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 106.68 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "CL21B105KAFNNNE"
+			(at 106.68 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5127,8 +5810,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 154.94 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(dnp no)
+		(uuid "de25df00-0cdb-4b59-bf68-42504fc6a7cf")
+		(property "Reference" "R1*1"
+			(at 156.4386 48.3178 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47"
+			(at 154.94 51.308 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 154.94 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNCF0805DTE47R0/6241668"
+			(at 154.94 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "47 Ohms ±0.5% 0.25W, 1/4W Chip Resistor 0805 (2012 Metric) Automotive AEC-Q200 Thin Film"
+			(at 154.94 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Stackpole Electronics Inc"
+			(at 154.94 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "RNCF0805DTE47R0"
+			(at 154.94 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "265111ea-55a7-484b-a702-5aca3ebec47a")
+		)
+		(pin "2"
+			(uuid "37f47b47-44b4-4018-9d5d-4b1f9c5ba464")
+		)
+		(instances
+			(project "Fast mirror sync board"
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "R1*1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
-		(at 106.68 54.61 0)
+		(at 121.92 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5136,7 +5906,7 @@
 		(dnp no)
 		(uuid "e2556e0e-83e0-4b87-8c14-daf225e7f0a8")
 		(property "Reference" "C4"
-			(at 109.0041 53.4041 0)
+			(at 124.2441 53.4041 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5145,7 +5915,7 @@
 			)
 		)
 		(property "Value" "1µF"
-			(at 109.0041 55.8284 0)
+			(at 124.2441 55.8284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5154,7 +5924,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 106.68 54.61 0)
+			(at 121.92 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5163,7 +5933,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
-			(at 106.68 54.61 0)
+			(at 121.92 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5172,7 +5942,7 @@
 			)
 		)
 		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
-			(at 106.68 54.61 0)
+			(at 121.92 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5181,7 +5951,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 106.68 54.61 0)
+			(at 121.92 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5190,7 +5960,7 @@
 			)
 		)
 		(property "Part" "CL21B105KAFNNNE"
-			(at 106.68 54.61 0)
+			(at 121.92 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5215,7 +5985,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 109.22 29.21 270)
+		(at 124.46 29.21 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5224,7 +5994,7 @@
 		(fields_autoplaced yes)
 		(uuid "eae96e09-89b1-4e59-a538-36ea1798fa97")
 		(property "Reference" "#PWR09"
-			(at 105.41 29.21 0)
+			(at 120.65 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5233,7 +6003,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 112.395 29.21 90)
+			(at 127.635 29.21 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5242,7 +6012,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 29.21 0)
+			(at 124.46 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5251,7 +6021,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 29.21 0)
+			(at 124.46 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5260,7 +6030,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 109.22 29.21 0)
+			(at 124.46 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5275,6 +6045,94 @@
 			(project ""
 				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 52.07 31.75 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f0c2db45-6704-4e40-a063-85126c135719")
+		(property "Reference" "C7"
+			(at 49.53 31.242 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1µF"
+			(at 50.292 33.528 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 52.07 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KAFNNNE/3886724"
+			(at 52.07 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1 µF ±10% 25V Ceramic Capacitor X7R 0805 (2012 Metric)"
+			(at 52.07 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 52.07 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "CL21B105KAFNNNE"
+			(at 52.07 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "51033af8-d64f-4a7c-b2a0-d9dd466c62c8")
+		)
+		(pin "2"
+			(uuid "dd8f6158-0852-4718-a98d-4b8f5ed1727f")
+		)
+		(instances
+			(project "Fast mirror sync board"
+				(path "/5eb20106-09f5-4eb3-8b8e-bd8be52ff37a"
+					(reference "C7")
 					(unit 1)
 				)
 			)
